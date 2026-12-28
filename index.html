@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>单词卡GIF表情包 · 70套1680张</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=ZCOOL+KuaiLe&display=swap" rel="stylesheet" />
+    <style>
+      * { box-sizing: border-box; }
+      :root {
+        --cream: #fff6e5;
+        --cream-2: #ffedcb;
+        --ink: #4a3428;
+        --ink-soft: #8a6f5c;
+        --card: #ffffff;
+        --line: #f3e2c2;
+        --orange: #ff8a3d;
+        --orange-deep: #f26d1d;
+        --pink: #ff6b81;
+        --shadow: 0 6px 18px rgba(190, 130, 60, 0.14);
+        --shadow-lg: 0 14px 34px rgba(190, 130, 60, 0.22);
+      }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(560px 380px at 8% -60px, #ffe3ae 0%, transparent 65%),
+          radial-gradient(640px 420px at 96% 120px, #ffd9e2 0%, transparent 65%),
+          radial-gradient(520px 520px at 50% 46%, #e7f6ff 0%, transparent 60%),
+          var(--cream);
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      .wrap { max-width: 1180px; margin: 0 auto; padding: 0 18px; }
+
+      /* ---------- hero ---------- */
+      .hero { position: relative; text-align: center; padding: 44px 18px 8px; overflow: hidden; }
+      .hero .kicker {
+        display: inline-block; background: #fff; border: 2px dashed #ffc98a; color: var(--orange-deep);
+        font-weight: 700; font-size: 13px; letter-spacing: 2px; padding: 5px 16px; border-radius: 999px;
+      }
+      .hero h1 {
+        font-family: "ZCOOL KuaiLe", "PingFang SC", sans-serif; font-weight: 400;
+        font-size: clamp(38px, 8vw, 64px); margin: 14px 0 6px; line-height: 1.15; color: #503322;
+      }
+      .hero h1 .hl { color: var(--orange-deep); }
+      .hero h1 .hl2 { color: var(--pink); }
+      .hero p.sub { margin: 0 auto; max-width: 620px; color: var(--ink-soft); font-size: 15.5px; line-height: 1.7; }
+      .hero-gifs { display: flex; justify-content: center; gap: clamp(4px, 2vw, 22px); margin: 18px auto 4px; max-width: 860px; }
+      .hero-gifs img {
+        width: clamp(72px, 15vw, 138px); height: auto; aspect-ratio: 1; object-fit: contain;
+        filter: drop-shadow(0 10px 14px rgba(190,130,60,.22));
+        animation: bob 2.6s ease-in-out infinite;
+      }
+      .hero-gifs img:nth-child(2) { animation-delay: .35s; }
+      .hero-gifs img:nth-child(3) { animation-delay: .7s; }
+      .hero-gifs img:nth-child(4) { animation-delay: 1.05s; }
+      .hero-gifs img:nth-child(5) { animation-delay: 1.4s; }
+      @keyframes bob { 0%,100% { transform: translateY(0) rotate(-1.5deg); } 50% { transform: translateY(-10px) rotate(1.5deg); } }
+      @media (prefers-reduced-motion: reduce) { .hero-gifs img { animation: none; } html { scroll-behavior: auto; } }
+      .stats { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin: 16px 0 4px; }
+      .stat { background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 10px 22px; box-shadow: var(--shadow); }
+      .stat b { font-family: "Baloo 2", sans-serif; font-size: 26px; color: var(--orange-deep); display: block; line-height: 1.1; }
+      .stat span { font-size: 12.5px; color: var(--ink-soft); letter-spacing: 1px; }
+
+      /* ---------- sticky toolbar ---------- */
+      .toolbar {
+        position: sticky; top: 0; z-index: 40; margin-top: 22px;
+        background: rgba(255, 246, 229, 0.92); backdrop-filter: blur(10px);
+        border-top: 2px solid var(--line); border-bottom: 2px solid var(--line);
+      }
+      .toolbar-in { display: flex; gap: 10px; align-items: center; padding-top: 12px; padding-bottom: 12px; flex-wrap: wrap; }
+      .search { flex: 1 1 220px; position: relative; }
+      .search input {
+        width: 100%; min-height: 46px; border: 2.5px solid #ffd9a8; border-radius: 999px;
+        background: #fff; padding: 0 44px 0 44px; font-size: 15.5px; color: var(--ink); outline: none;
+        font-family: inherit;
+      }
+      .search input:focus { border-color: var(--orange); box-shadow: 0 0 0 4px rgba(255,138,61,.18); }
+      .search .ico { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: #d9a05b; pointer-events: none; display: flex; }
+      .search .clear {
+        position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+        width: 36px; height: 36px; border: none; border-radius: 50%; background: #fff1dc; color: var(--orange-deep);
+        font-size: 16px; cursor: pointer; display: none; align-items: center; justify-content: center;
+      }
+      .search.has-text .clear { display: flex; }
+      .btn {
+        min-height: 46px; border: none; cursor: pointer; font-family: inherit; font-weight: 700;
+        border-radius: 999px; padding: 0 22px; font-size: 15px; display: inline-flex; align-items: center; gap: 8px;
+        transition: transform .15s ease, box-shadow .15s ease;
+      }
+      .btn:active { transform: scale(.97); }
+      .btn-all {
+        background: linear-gradient(135deg, #ffa53d, #ff6b81); color: #fff;
+        box-shadow: 0 8px 20px rgba(255, 110, 90, .38);
+      }
+      .btn-all:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(255,110,90,.45); }
+      .btn-all small { font-weight: 400; opacity: .92; font-size: 12px; }
+      .result-count { font-size: 13.5px; color: var(--ink-soft); white-space: nowrap; }
+      .result-count b { color: var(--orange-deep); font-family: "Baloo 2", sans-serif; font-size: 16px; }
+
+      /* ---------- theme chips ---------- */
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 18px 0 4px; }
+      .chip {
+        min-height: 38px; padding: 6px 15px 6px 11px; border-radius: 999px; cursor: pointer;
+        background: #fff; border: 2px solid var(--line); color: var(--ink);
+        font-family: inherit; font-size: 14px; font-weight: 600;
+        display: inline-flex; align-items: center; gap: 7px; transition: all .15s ease;
+      }
+      .chip .dot { width: 11px; height: 11px; border-radius: 50%; flex: none; }
+      .chip:hover { border-color: #ffc98a; transform: translateY(-1px); }
+      .chip.active { background: var(--ink); border-color: var(--ink); color: #fff7e8; box-shadow: var(--shadow); }
+
+      /* ---------- set sections ---------- */
+      .set { margin: 34px 0 8px; scroll-margin-top: 96px; }
+      .set-head {
+        display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+        background: #fff; border: 2px solid var(--line); border-radius: 24px;
+        padding: 16px 20px; box-shadow: var(--shadow); position: relative; overflow: hidden;
+      }
+      .set-head::before {
+        content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 10px;
+        background: var(--accent, var(--orange));
+      }
+      .set-thumb { width: 74px; height: 74px; object-fit: contain; flex: none; margin-left: 6px; }
+      .set-meta { flex: 1 1 260px; min-width: 0; }
+      .set-meta h2 {
+        font-family: "ZCOOL KuaiLe", "PingFang SC", sans-serif; font-weight: 400;
+        font-size: 25px; margin: 0 0 3px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+      }
+      .set-meta h2 .no {
+        font-family: "Baloo 2", sans-serif; font-size: 13px; font-weight: 800; color: #fff;
+        background: var(--accent, var(--orange)); border-radius: 999px; padding: 2px 11px; letter-spacing: .5px;
+      }
+      .set-meta p { margin: 0; color: var(--ink-soft); font-size: 13.5px; line-height: 1.6; }
+      .btn-pack {
+        background: var(--accent, var(--orange)); color: #fff; min-height: 44px; padding: 0 20px; font-size: 14.5px;
+        box-shadow: 0 8px 18px rgba(120, 80, 40, .22); flex: none;
+      }
+      .btn-pack:hover { transform: translateY(-2px); }
+      .btn-pack:disabled { opacity: .55; cursor: wait; transform: none; }
+
+      .grid {
+        display: grid; gap: 14px; margin-top: 16px;
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      }
+      @media (max-width: 560px) {
+        .grid { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+        .card { padding: 8px 7px 10px; border-radius: 16px; }
+        .card .en { font-size: 13.5px; }
+        .card .zh { font-size: 12px; }
+        .card .dl { font-size: 12.5px; white-space: nowrap; gap: 4px; }
+        .set { scroll-margin-top: 176px; }
+      }
+      @media (max-width: 380px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+      .card {
+        background: var(--card); border: 2px solid var(--line); border-radius: 20px;
+        padding: 10px 10px 12px; text-align: center; box-shadow: 0 3px 10px rgba(190,130,60,.08);
+        transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+        display: flex; flex-direction: column;
+      }
+      .card:hover { transform: translateY(-4px) rotate(-.6deg); box-shadow: var(--shadow-lg); border-color: #ffd9a8; }
+      .card .pic {
+        border: none; background: #ffffff;
+        border-radius: 14px; padding: 4px; cursor: zoom-in; width: 100%; position: relative;
+      }
+      .card .pic::after {
+        content: "动图加载中…"; position: absolute; inset: 0; display: flex;
+        align-items: center; justify-content: center; color: #d9a05b;
+        font-size: 13px; font-weight: 600; letter-spacing: 1px; pointer-events: none;
+        animation: picPulse 1.2s ease-in-out infinite;
+      }
+      .card .pic.done::after { content: none; animation: none; }
+      @keyframes picPulse { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .card .pic::after { animation: none; } }
+      .card .pic img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; display: block; opacity: 0; transition: opacity .3s ease; }
+      .card .pic img.loaded { opacity: 1; }
+      .set-thumb { opacity: 0; transition: opacity .3s ease; }
+      .set-thumb.loaded { opacity: 1; }
+      .card .en {
+        font-family: "Baloo 2", "PingFang SC", sans-serif; font-weight: 700; font-size: 16.5px;
+        margin-top: 8px; line-height: 1.25; word-break: break-word;
+      }
+      .card .zh { color: var(--ink-soft); font-size: 13px; margin-top: 1px; }
+      .card .dl {
+        margin-top: 9px; min-height: 38px; border: 2px solid var(--line); background: #fffaf0;
+        color: var(--orange-deep); font-family: inherit; font-weight: 700; font-size: 13.5px;
+        border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+        transition: all .15s ease; width: 100%;
+      }
+      .card .dl:hover { background: var(--orange); border-color: var(--orange); color: #fff; }
+      .card .dl:active { transform: scale(.96); }
+      .hidden { display: none !important; }
+
+      .empty {
+        text-align: center; padding: 70px 20px; color: var(--ink-soft);
+      }
+      .empty img { width: 130px; height: auto; }
+      .empty h3 { font-family: "ZCOOL KuaiLe", sans-serif; font-weight: 400; font-size: 24px; color: var(--ink); margin: 12px 0 6px; }
+
+      footer {
+        margin: 56px 0 0; padding: 30px 18px 44px; text-align: center; color: var(--ink-soft);
+        font-size: 13.5px; line-height: 1.9; border-top: 2px dashed var(--line);
+      }
+      footer .foot-title { font-family: "ZCOOL KuaiLe", sans-serif; font-size: 19px; color: var(--ink); }
+
+      /* ---------- lightbox ---------- */
+      .lightbox {
+        position: fixed; inset: 0; z-index: 80; background: rgba(74, 47, 30, .55);
+        backdrop-filter: blur(6px); display: none; align-items: center; justify-content: center; padding: 18px;
+      }
+      .lightbox.open { display: flex; }
+      .lb-card {
+        background: #fffdf6; border-radius: 28px; padding: 22px 22px 20px; text-align: center;
+        max-width: 400px; width: 100%; box-shadow: 0 30px 70px rgba(60,35,10,.4); position: relative;
+        animation: pop .22s ease;
+      }
+      @keyframes pop { from { transform: scale(.9); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+      .lb-card img.big { width: min(300px, 74vw); height: auto; aspect-ratio: 1; object-fit: contain; }
+      .lb-en { font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 30px; line-height: 1.2; margin-top: 4px; }
+      .lb-zh { color: var(--ink-soft); font-size: 16px; margin-top: 2px; }
+      .lb-album { font-size: 12.5px; color: #c39a6b; margin-top: 6px; letter-spacing: 1px; }
+      .lb-actions { display: flex; gap: 10px; justify-content: center; margin-top: 16px; flex-wrap: wrap; }
+      .lb-nav {
+        min-height: 46px; min-width: 52px; border-radius: 999px; border: 2px solid var(--line);
+        background: #fff; font-size: 18px; cursor: pointer; color: var(--ink); font-family: inherit;
+      }
+      .lb-close {
+        position: absolute; top: 12px; right: 12px; width: 40px; height: 40px; border-radius: 50%;
+        border: none; background: #fff1dc; color: var(--orange-deep); font-size: 17px; cursor: pointer;
+      }
+
+      /* ---------- packing progress ---------- */
+      .packing {
+        position: fixed; inset: 0; z-index: 90; background: rgba(74, 47, 30, .5);
+        backdrop-filter: blur(6px); display: none; align-items: center; justify-content: center; padding: 18px;
+      }
+      .packing.open { display: flex; }
+      .pack-card {
+        background: #fffdf6; border-radius: 26px; padding: 28px 26px 24px; text-align: center;
+        max-width: 380px; width: 100%; box-shadow: 0 30px 70px rgba(60,35,10,.4);
+      }
+      .pack-card img { width: 92px; height: auto; animation: bob 1.6s ease-in-out infinite; }
+      .pack-card h3 { font-family: "ZCOOL KuaiLe", sans-serif; font-weight: 400; font-size: 23px; margin: 10px 0 4px; }
+      .pack-card p { margin: 0; color: var(--ink-soft); font-size: 13.5px; }
+      .bar { height: 14px; background: #ffe9c4; border-radius: 999px; overflow: hidden; margin: 18px 0 8px; }
+      .bar i { display: block; height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, #ffa53d, #ff6b81); transition: width .2s ease; }
+      .pack-num { font-family: "Baloo 2", sans-serif; font-weight: 700; color: var(--orange-deep); font-size: 15px; }
+      .btn-cancel {
+        margin-top: 16px; min-height: 42px; padding: 0 24px; border-radius: 999px; cursor: pointer;
+        border: 2px solid var(--line); background: #fff; color: var(--ink-soft); font-family: inherit; font-weight: 700; font-size: 14px;
+      }
+
+      .toast {
+        position: fixed; left: 50%; bottom: calc(26px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        transform: translate(-50%, 80px); z-index: 100; background: var(--ink); color: #fff7e8;
+        padding: 12px 24px; border-radius: 999px; font-size: 14.5px; font-weight: 600;
+        box-shadow: 0 14px 34px rgba(60,35,10,.35); transition: transform .3s ease; max-width: 92vw; text-align: center;
+      }
+      .toast.show { transform: translate(-50%, 0); }
+
+      .backtop {
+        position: fixed; right: 16px; z-index: 50; width: 48px; height: 48px; border-radius: 50%;
+        bottom: calc(20px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        border: 2px solid var(--line); background: #fff; color: var(--orange-deep); font-size: 19px;
+        cursor: pointer; box-shadow: var(--shadow); display: none; align-items: center; justify-content: center;
+      }
+      .backtop.show { display: flex; }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <span class="kicker">英 文 单 词 闪 卡 · 动 图 表 情 包</span>
+      <h1>单词卡 <span class="hl">GIF</span> <span class="hl2">表情包</span></h1>
+      <p class="sub">圆润小伙伴举着英文单词弹弹跳跳，70 个主题、1680 张无边框动图全在这里，新补齐家庭日常、课堂学习、办公工作、旅行住宿、看病就医、兴趣爱好、手机网络、运动健身、城市生活、数字金钱 10 套简单高频主题。点图片看大图，单张能下载，整套和全部都能打包带走。</p>
+      <div class="hero-gifs" aria-hidden="true">
+        <img src="assets/animals/04.gif" alt="" />
+        <img src="assets/food/10.gif" alt="" />
+        <img src="assets/transport/12.gif" alt="" />
+        <img src="assets/dino/01.gif" alt="" />
+        <img src="assets/ocean/03.gif" alt="" />
+      </div>
+      <div class="stats">
+        <div class="stat"><b>70</b><span>套主题专辑</span></div>
+        <div class="stat"><b>1680</b><span>张 GIF 动图</span></div>
+        <div class="stat"><b>24</b><span>张 / 每套</span></div>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <div class="wrap toolbar-in">
+        <div class="search" id="searchBox">
+          <span class="ico">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+          </span>
+          <input id="searchInput" type="search" placeholder="搜单词：cat、猫、苹果、rocket…" autocomplete="off" />
+          <button class="clear" id="searchClear" aria-label="清空搜索">✕</button>
+        </div>
+        <span class="result-count" id="resultCount"></span>
+        <button class="btn btn-all" id="downloadAll">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 5-5m-5 5-5-5"/><path d="M4 19h16"/></svg>
+          全部打包下载 <small>1680张 · 约233MB</small>
+        </button>
+      </div>
+    </div>
+
+    <main class="wrap">
+      <nav class="chips" id="chips" aria-label="主题筛选"></nav>
+      <div id="sets"></div>
+      <div class="empty hidden" id="empty">
+        <img src="assets/feelings/06.gif" alt="" />
+        <h3>没找到这个单词</h3>
+        <p>换个英文或中文试试，比如「cat」「猫」「火箭」。</p>
+      </div>
+    </main>
+
+    <footer>
+      <div class="foot-title">单词卡 GIF 表情包</div>
+      70 套主题 · 1680 张动图 · 版权 © 前田火花<br />
+      下载的 GIF 可以直接发微信、做课件闪卡，边玩边记单词。
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+      <div class="lb-card">
+        <button class="lb-close" id="lbClose" aria-label="关闭">✕</button>
+        <img class="big" id="lbImg" src="assets/animals/01.gif" alt="" />
+        <div class="lb-en" id="lbEn"></div>
+        <div class="lb-zh" id="lbZh"></div>
+        <div class="lb-album" id="lbAlbum"></div>
+        <div class="lb-actions">
+          <button class="lb-nav" id="lbPrev" aria-label="上一张">‹</button>
+          <button class="btn btn-all" id="lbDownload">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 5-5m-5 5-5-5"/><path d="M4 19h16"/></svg>
+            下载这张 GIF
+          </button>
+          <button class="lb-nav" id="lbNext" aria-label="下一张">›</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="packing" id="packing" role="dialog" aria-modal="true">
+      <div class="pack-card">
+        <img src="assets/animals/03.gif" alt="" />
+        <h3 id="packTitle">正在打包…</h3>
+        <p id="packDesc">把动图一张张装进压缩包</p>
+        <div class="bar"><i id="packBar"></i></div>
+        <div class="pack-num" id="packNum">0 / 0</div>
+        <button class="btn-cancel" id="packCancel">取消打包</button>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+    <button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+
+    <script src="assets/data.js"></script>
+    <script>
+      (function () {
+        var SETS = window.WORDCARD_SETS || [];
+        var setsEl = document.getElementById("sets");
+        var chipsEl = document.getElementById("chips");
+        var searchInput = document.getElementById("searchInput");
+        var searchBox = document.getElementById("searchBox");
+        var resultCount = document.getElementById("resultCount");
+        var emptyEl = document.getElementById("empty");
+        var activeTheme = "all";
+        var query = "";
+
+        function pad(n) { return (n < 10 ? "0" : "") + n; }
+        var SLOW450 = { animals2: 1, drinks: 1, family: 1, fruits: 1, toys: 1 };
+        function gifPath(set, i) {
+          return "assets/" + set.id + "/" + pad(i + 1) + ".gif" + (SLOW450[set.id] ? "?v=slow450" : "");
+        }
+        function fileName(set, i) {
+          var w = set.words[i];
+          return pad(i + 1) + "-" + w.en.replace(/[\\/:*?"<>|]/g, " ") + "-" + w.zh + ".gif";
+        }
+        function esc(s) {
+          return String(s).replace(/[&<>"']/g, function (c) {
+            return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+          });
+        }
+
+        /* ---------- render chips ---------- */
+        var chipsHtml = '<button class="chip active" data-theme="all"><span class="dot" style="background:linear-gradient(135deg,#ffa53d,#ff6b81)"></span>全部 70 套</button>';
+        SETS.forEach(function (set) {
+          chipsHtml += '<button class="chip" data-theme="' + set.id + '"><span class="dot" style="background:' + set.color + '"></span>' + esc(set.label) + "</button>";
+        });
+        chipsEl.innerHTML = chipsHtml;
+
+        /* ---------- render sets & cards ---------- */
+        // 1680 张 GIF 约 233MB，不能一打开页面就全塞给浏览器加载，
+        // 否则排在后面的套装（比如自然套）会被前面的图堵住迟迟出不来。
+        // 先放 1x1 透明占位，滑到附近再真正加载（见下方 IntersectionObserver）。
+        var PLACEHOLDER = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+        var dlIcon = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 5-5m-5 5-5-5"/><path d="M4 19h16"/></svg>';
+        var html = "";
+        SETS.forEach(function (set, si) {
+          html += '<section class="set" id="set-' + set.id + '" data-theme="' + set.id + '" style="--accent:' + set.color + '">';
+          html += '<div class="set-head">';
+          html += '<img class="set-thumb lazy-gif" src="' + PLACEHOLDER + '" data-src="' + gifPath(set, 0) + '" alt="" decoding="async" />';
+          html += '<div class="set-meta"><h2><span class="no">第 ' + (si + 1) + ' 套 · 24 张</span>' + esc(set.album) + "</h2>";
+          html += "<p>" + esc(set.intro) + "</p></div>";
+          html += '<button class="btn btn-pack" data-pack="' + si + '">' + dlIcon + " 打包下载本套</button>";
+          html += "</div>";
+          html += '<div class="grid">';
+          set.words.forEach(function (w, i) {
+            html += '<article class="card" data-set="' + si + '" data-idx="' + i + '" data-search="' + esc((w.en + " " + w.zh + " " + set.album + " " + set.label).toLowerCase()) + '">';
+            html += '<button class="pic" data-view="' + si + ":" + i + '" aria-label="查看大图 ' + esc(w.en) + " " + esc(w.zh) + '">';
+            html += '<img class="lazy-gif" src="' + PLACEHOLDER + '" data-src="' + gifPath(set, i) + '" alt="' + esc(w.en) + " " + esc(w.zh) + ' 单词卡GIF" decoding="async" width="240" height="240" />';
+            html += "</button>";
+            html += '<div class="en">' + esc(w.en) + '</div><div class="zh">' + esc(w.zh) + "</div>";
+            html += '<button class="dl" data-dl="' + si + ":" + i + '">' + dlIcon + " 下载 GIF</button>";
+            html += "</article>";
+          });
+          html += "</div></section>";
+        });
+        setsEl.innerHTML = html;
+
+        /* ---------- 按需加载动图：滑到哪套加载哪套，失败自动重试 ---------- */
+        function startLoad(img) {
+          if (img.getAttribute("data-started")) return;
+          img.setAttribute("data-started", "1");
+          img.src = img.getAttribute("data-src");
+        }
+        document.addEventListener("load", function (e) {
+          var img = e.target;
+          if (!img.classList || !img.classList.contains("lazy-gif")) return;
+          if (!img.getAttribute("data-started")) return; // 占位图不算
+          img.classList.add("loaded");
+          var pic = img.closest(".pic");
+          if (pic) pic.classList.add("done");
+        }, true);
+        document.addEventListener("error", function (e) {
+          var img = e.target;
+          if (!img.classList || !img.classList.contains("lazy-gif")) return;
+          if (!img.getAttribute("data-started")) return;
+          var tries = Number(img.getAttribute("data-retries") || 0);
+          if (tries >= 4) return;
+          img.setAttribute("data-retries", String(tries + 1));
+          setTimeout(function () {
+            img.src = img.getAttribute("data-src") + "?retry=" + (tries + 1);
+          }, 600 * (tries + 1));
+        }, true);
+        var lazyImgs = setsEl.querySelectorAll("img.lazy-gif");
+        if ("IntersectionObserver" in window) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                startLoad(entry.target);
+                io.unobserve(entry.target);
+              }
+            });
+          }, { rootMargin: "900px 0px" });
+          lazyImgs.forEach(function (img) { io.observe(img); });
+        } else {
+          lazyImgs.forEach(startLoad);
+        }
+
+        /* ---------- filtering ---------- */
+        function applyFilter() {
+          var q = query.trim().toLowerCase();
+          var visible = 0;
+          SETS.forEach(function (set, si) {
+            var section = document.getElementById("set-" + set.id);
+            var themeOk = activeTheme === "all" || activeTheme === set.id;
+            var shownInSet = 0;
+            var cards = section.querySelectorAll(".card");
+            cards.forEach(function (card) {
+              var ok = themeOk && (!q || card.getAttribute("data-search").indexOf(q) !== -1);
+              card.classList.toggle("hidden", !ok);
+              if (ok) { shownInSet++; visible++; }
+            });
+            section.classList.toggle("hidden", shownInSet === 0);
+          });
+          emptyEl.classList.toggle("hidden", visible !== 0);
+          resultCount.innerHTML = "共 <b>" + visible + "</b> 张";
+        }
+        applyFilter();
+
+        chipsEl.addEventListener("click", function (e) {
+          var chip = e.target.closest(".chip");
+          if (!chip) return;
+          chipsEl.querySelectorAll(".chip").forEach(function (c) { c.classList.remove("active"); });
+          chip.classList.add("active");
+          activeTheme = chip.getAttribute("data-theme");
+          applyFilter();
+          if (activeTheme !== "all") {
+            var target = document.getElementById("set-" + activeTheme);
+            if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+
+        var searchTimer = null;
+        searchInput.addEventListener("input", function () {
+          searchBox.classList.toggle("has-text", !!searchInput.value);
+          clearTimeout(searchTimer);
+          searchTimer = setTimeout(function () {
+            query = searchInput.value;
+            applyFilter();
+          }, 160);
+        });
+        document.getElementById("searchClear").addEventListener("click", function () {
+          searchInput.value = "";
+          query = "";
+          searchBox.classList.remove("has-text");
+          applyFilter();
+          searchInput.focus();
+        });
+
+        /* ---------- toast ---------- */
+        var toastEl = document.getElementById("toast");
+        var toastTimer = null;
+        function toast(msg) {
+          toastEl.textContent = msg;
+          toastEl.classList.add("show");
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () { toastEl.classList.remove("show"); }, 3200);
+        }
+
+        /* ---------- single download ---------- */
+        function saveBlob(blob, name) {
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement("a");
+          a.href = url;
+          a.download = name;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+        }
+        function downloadOne(si, i) {
+          var set = SETS[si];
+          var name = set.album + "-" + fileName(set, i);
+          fetch(gifPath(set, i))
+            .then(function (r) { if (!r.ok) throw new Error(r.status); return r.blob(); })
+            .then(function (blob) {
+              saveBlob(blob, name);
+              toast("已下载 " + set.words[i].en + "（" + set.words[i].zh + "）GIF");
+            })
+            .catch(function () {
+              var a = document.createElement("a");
+              a.href = gifPath(set, i);
+              a.download = name;
+              document.body.appendChild(a);
+              a.click();
+              a.remove();
+            });
+        }
+
+        /* ---------- ZIP writer (store method, no compression needed for GIF) ---------- */
+        var crcTable = null;
+        function crc32(bytes) {
+          if (!crcTable) {
+            crcTable = [];
+            for (var n = 0; n < 256; n++) {
+              var c = n;
+              for (var k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1;
+              crcTable[n] = c >>> 0;
+            }
+          }
+          var crc = 0xffffffff;
+          for (var i = 0; i < bytes.length; i++) {
+            crc = crcTable[(crc ^ bytes[i]) & 0xff] ^ (crc >>> 8);
+          }
+          return (crc ^ 0xffffffff) >>> 0;
+        }
+        function buildZip(files) {
+          // files: [{name, data:Uint8Array}]
+          var encoder = new TextEncoder();
+          var chunks = [];
+          var central = [];
+          var offset = 0;
+          var now = new Date();
+          var dosTime = ((now.getHours() & 31) << 11) | ((now.getMinutes() & 63) << 5) | ((now.getSeconds() >> 1) & 31);
+          var dosDate = (((now.getFullYear() - 1980) & 127) << 9) | (((now.getMonth() + 1) & 15) << 5) | (now.getDate() & 31);
+          files.forEach(function (f) {
+            var nameBytes = encoder.encode(f.name);
+            var crc = crc32(f.data);
+            var local = new DataView(new ArrayBuffer(30));
+            local.setUint32(0, 0x04034b50, true);
+            local.setUint16(4, 20, true);
+            local.setUint16(6, 0x0800, true); // UTF-8 filename flag
+            local.setUint16(8, 0, true); // store
+            local.setUint16(10, dosTime, true);
+            local.setUint16(12, dosDate, true);
+            local.setUint32(14, crc, true);
+            local.setUint32(18, f.data.length, true);
+            local.setUint32(22, f.data.length, true);
+            local.setUint16(26, nameBytes.length, true);
+            local.setUint16(28, 0, true);
+            chunks.push(new Uint8Array(local.buffer), nameBytes, f.data);
+
+            var cen = new DataView(new ArrayBuffer(46));
+            cen.setUint32(0, 0x02014b50, true);
+            cen.setUint16(4, 20, true);
+            cen.setUint16(6, 20, true);
+            cen.setUint16(8, 0x0800, true);
+            cen.setUint16(10, 0, true);
+            cen.setUint16(12, dosTime, true);
+            cen.setUint16(14, dosDate, true);
+            cen.setUint32(16, crc, true);
+            cen.setUint32(20, f.data.length, true);
+            cen.setUint32(24, f.data.length, true);
+            cen.setUint16(28, nameBytes.length, true);
+            cen.setUint32(42, offset, true);
+            central.push(new Uint8Array(cen.buffer), nameBytes);
+
+            offset += 30 + nameBytes.length + f.data.length;
+          });
+          var centralSize = central.reduce(function (s, c) { return s + c.length; }, 0);
+          var end = new DataView(new ArrayBuffer(22));
+          end.setUint32(0, 0x06054b50, true);
+          end.setUint16(8, files.length, true);
+          end.setUint16(10, files.length, true);
+          end.setUint32(12, centralSize, true);
+          end.setUint32(16, offset, true);
+          return new Blob(chunks.concat(central, [new Uint8Array(end.buffer)]), { type: "application/zip" });
+        }
+
+        /* ---------- packing with progress ---------- */
+        var packingEl = document.getElementById("packing");
+        var packTitle = document.getElementById("packTitle");
+        var packDesc = document.getElementById("packDesc");
+        var packBar = document.getElementById("packBar");
+        var packNum = document.getElementById("packNum");
+        var packCancelled = false;
+        var packingBusy = false;
+        document.getElementById("packCancel").addEventListener("click", function () {
+          packCancelled = true;
+        });
+
+        function packAndDownload(items, zipName, title) {
+          // items: [{path, name}]
+          if (packingBusy) { toast("正在打包中，稍等一下"); return; }
+          packingBusy = true;
+          packCancelled = false;
+          packTitle.textContent = title;
+          packDesc.textContent = "把 " + items.length + " 张动图装进压缩包，装好会自动开始下载";
+          packBar.style.width = "0%";
+          packNum.textContent = "0 / " + items.length;
+          packingEl.classList.add("open");
+
+          var files = new Array(items.length);
+          var done = 0;
+          var next = 0;
+          var failed = 0;
+
+          function worker() {
+            if (packCancelled) return Promise.resolve();
+            var idx = next++;
+            if (idx >= items.length) return Promise.resolve();
+            return fetch(items[idx].path)
+              .then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
+              .then(function (buf) {
+                files[idx] = { name: items[idx].name, data: new Uint8Array(buf) };
+              })
+              .catch(function () { failed++; })
+              .then(function () {
+                done++;
+                packBar.style.width = Math.round((done / items.length) * 100) + "%";
+                packNum.textContent = done + " / " + items.length;
+                return worker();
+              });
+          }
+          var workers = [];
+          for (var w = 0; w < 6; w++) workers.push(worker());
+          Promise.all(workers).then(function () {
+            packingEl.classList.remove("open");
+            packingBusy = false;
+            if (packCancelled) { toast("已取消打包"); return; }
+            var ready = files.filter(Boolean);
+            if (!ready.length) { toast("打包失败，请检查网络后重试"); return; }
+            saveBlob(buildZip(ready), zipName);
+            toast(failed ? "打包完成（" + failed + " 张没取到，已跳过）" : "打包完成，开始下载 " + zipName);
+          });
+        }
+
+        function packSet(si) {
+          var set = SETS[si];
+          var items = set.words.map(function (w, i) {
+            return { path: gifPath(set, i), name: set.album + "/" + fileName(set, i) };
+          });
+          packAndDownload(items, set.album + "-24张GIF.zip", "正在打包《" + set.album + "》");
+        }
+        function packAll() {
+          var items = [];
+          SETS.forEach(function (set) {
+            set.words.forEach(function (w, i) {
+              items.push({ path: gifPath(set, i), name: set.album + "/" + fileName(set, i) });
+            });
+          });
+          packAndDownload(items, "单词卡GIF表情包-70套1680张.zip", "正在打包全部 1680 张");
+        }
+        document.getElementById("downloadAll").addEventListener("click", packAll);
+
+        /* ---------- lightbox ---------- */
+        var lb = document.getElementById("lightbox");
+        var lbImg = document.getElementById("lbImg");
+        var lbEn = document.getElementById("lbEn");
+        var lbZh = document.getElementById("lbZh");
+        var lbAlbum = document.getElementById("lbAlbum");
+        var lbSet = 0, lbIdx = 0;
+        function showLb(si, i) {
+          lbSet = si; lbIdx = i;
+          var set = SETS[si], w = set.words[i];
+          lbImg.src = gifPath(set, i);
+          lbImg.alt = w.en + " " + w.zh + " 单词卡GIF";
+          lbEn.textContent = w.en;
+          lbZh.textContent = w.zh;
+          lbAlbum.textContent = "《" + set.album + "》 · 第 " + (i + 1) + " / 24 张";
+          lb.classList.add("open");
+        }
+        function closeLb() { lb.classList.remove("open"); }
+        document.getElementById("lbClose").addEventListener("click", closeLb);
+        lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
+        document.getElementById("lbPrev").addEventListener("click", function () { showLb(lbSet, (lbIdx + 23) % 24); });
+        document.getElementById("lbNext").addEventListener("click", function () { showLb(lbSet, (lbIdx + 1) % 24); });
+        document.getElementById("lbDownload").addEventListener("click", function () { downloadOne(lbSet, lbIdx); });
+        document.addEventListener("keydown", function (e) {
+          if (!lb.classList.contains("open")) return;
+          if (e.key === "Escape") closeLb();
+          if (e.key === "ArrowLeft") showLb(lbSet, (lbIdx + 23) % 24);
+          if (e.key === "ArrowRight") showLb(lbSet, (lbIdx + 1) % 24);
+        });
+
+        /* ---------- card actions (delegated) ---------- */
+        setsEl.addEventListener("click", function (e) {
+          var packBtn = e.target.closest("[data-pack]");
+          if (packBtn) { packSet(Number(packBtn.getAttribute("data-pack"))); return; }
+          var dlBtn = e.target.closest("[data-dl]");
+          if (dlBtn) {
+            var p = dlBtn.getAttribute("data-dl").split(":");
+            downloadOne(Number(p[0]), Number(p[1]));
+            return;
+          }
+          var viewBtn = e.target.closest("[data-view]");
+          if (viewBtn) {
+            var v = viewBtn.getAttribute("data-view").split(":");
+            showLb(Number(v[0]), Number(v[1]));
+          }
+        });
+
+        /* ---------- back to top ---------- */
+        var backTop = document.getElementById("backTop");
+        window.addEventListener("scroll", function () {
+          backTop.classList.toggle("show", window.scrollY > 900);
+        }, { passive: true });
+        backTop.addEventListener("click", function () {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      })();
+    </script>
+  </body>
+</html>
